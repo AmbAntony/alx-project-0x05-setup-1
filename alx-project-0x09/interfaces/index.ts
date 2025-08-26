@@ -1,4 +1,4 @@
-import * as React from "react"
+import { ReactNode } from "react";
 
 export interface ReactComponentProps {
     children: React.ReactNode
@@ -11,5 +11,10 @@ export interface GeneratedImageProps {
     height?: string
     action: (imagePath: string) => void
 }
+
+export type RequestProps = {
+  prompt: string;
+}
+
 
 export type ImageProps = Pick<GeneratedImageProps, "imageUrl" | "prompt">
